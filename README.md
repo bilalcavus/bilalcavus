@@ -2,7 +2,6 @@
   <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcndyeGRocHNrenN6ODNxcnF1NDNuZ2N1ajVnZjJ3ZmJrMnFnYXRneiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/iIqmM5tTjmpOB9mpbn/giphy.gif" width="500"/>
 </p>
 
-<h1 align="left">Hey, I'm Bilal 👋</h1>
 <h3 align="left">I'm a mobile developer who building with Flutter and Kotlin.
 <h3 align="left">✨ Don't forget to check out my portfolio for more:  
 👉 https://bilalcavus.github.io/MyPortfolio
