@@ -23,6 +23,21 @@
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
 </p>
 
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=bilalcavus&theme=tokyonight&hide_border=true"
+       alt="GitHub Streak" />
+</p>
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img width="100%"
+       src="https://github-readme-activity-graph.vercel.app/graph?username=bilalcavus&theme=tokyo-night&hide_border=true&area=true"
+       alt="Contribution Activity Graph" />
+</p>
+
 ---
 
 ## 🌐 Connect with Me
