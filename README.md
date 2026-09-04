@@ -30,14 +30,6 @@
        alt="GitHub Streak" />
 </p>
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <img width="100%"
-       src="https://github-readme-activity-graph.vercel.app/graph?username=bilalcavus&theme=tokyo-night&hide_border=true&area=true"
-       alt="Contribution Activity Graph" />
-</p>
-
 ---
 
 ## 🌐 Connect with Me
